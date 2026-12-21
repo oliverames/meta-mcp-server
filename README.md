@@ -1,4 +1,8 @@
 <p align="center">
+  <strong>This repository is archived. Development continues at <a href="https://github.com/holms/meta-mcp-server-next">holms/meta-mcp-server-next</a> (<code>meta-mcp-server-next</code> on npm).</strong>
+</p>
+
+<p align="center">
   <img src="assets/icon.png" width="80" height="80" alt="Meta">
 </p>
 
